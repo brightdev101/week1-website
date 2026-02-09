@@ -1,0 +1,78 @@
+/* Background and text */
+body {
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  background-color: #ffffff2;
+  color: #333;
+  margin: 20px;
+}
+
+/* Headings */
+h1 {
+  color: #ffffff;
+}
+
+h2 {
+  color: #264653;
+}
+
+/* Lists */
+ul li {
+  margin-bottom: 5px;
+}
+
+/* Links */
+a {
+  color: #e76f51;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+/* Sections spacing */
+header, section {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+/* Optional: subtle shadow */
+header, section {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#services ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+/* Hero header */
+header {
+  text-align: center;
+  background-color: #2a9d8f;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* Links in header */
+header a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Services section */
+#services {
+  display: flex;
+  flex-direction: column; /* vertical stacking */
+  gap: 10px;
+}
+
+/* Contact section */
+#contact a {
+  color: #e76f51;
+}
+<img src="https://via.placeholder.com/150" alt="Logo" style="display:block;margin:auto;">
